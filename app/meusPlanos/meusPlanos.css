@@ -1,0 +1,36 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 236, 180);
+}
+.cont{
+    width: 50vw;
+    height: 100dvw;
+    background-color:  rgb(249, 228, 121);
+    color: black;
+    display: flex;
+    align-items:center ;
+    text-align: justify;
+    flex-direction: column;
+}
+h1{
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+p{
+margin: 5px;
+}
+img{
+    width: 60dvh;
+    height: 30vw;
+}
+.navbar{
+background-color: rgb(255, 255, 131);
+width: 230dvh;
+height: 50px;
+display: flex;
+justify-content: space-around;
+align-items: center;
+}
+
